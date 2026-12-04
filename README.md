@@ -4,6 +4,13 @@ Fun Habit Tracker is a Windows-first, local-first habit application. Its core wo
 run on a loopback-only ASP.NET Core host, keep data in SQLite, and do not require an
 internet connection.
 
+## 24-second demo
+
+Mark a habit as done, see today's progress update, and switch to the compact view.
+The demo uses sample habits in the running app.
+
+![Fun Habit Tracker demo: mark reading as done, watch today's progress rise from 0% to 33%, then see the same 1 of 3 completed in the compact view.](docs/media/fun-habit-tracker-demo.gif)
+
 ## Features
 
 - Today view with reversible Pending, Done, and Skipped states and a one-click completion marker.
